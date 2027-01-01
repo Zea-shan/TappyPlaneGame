@@ -78,10 +78,5 @@ These are documented report results; this README does not claim that the tests w
 - **Additional audio:** [ElevenLabs](https://elevenlabs.io/)
 - **Tutorial:** [Unity Tutorial Series: Tappy Plane (2025) by Zabbott](https://www.youtube.com/playlist?list=PLWvKL9B7OkS8QnWLc_SyojpROE29qoLcX)
 
-## Team
-
-- Zeeshan Ahmed
-- Shehla Ibrar
-- Haris Zafar
 
 Created for the Game Development course at Federal Urdu University.
